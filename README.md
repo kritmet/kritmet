@@ -51,18 +51,7 @@
 
 
 ###
-
-
-<br>
-<h2 align="left">📊 Github Stats</h2>
-  
 <br/>  
-
-
-<div align="left">
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=kritmet&show_icons=true&theme=dark&count_private=true)
-
 </div>  
 <h2 align="left">💼 Social</h2>
 
