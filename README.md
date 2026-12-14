@@ -14,8 +14,7 @@
 <br>
 <div style="float: left" >
 
-![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=31j4m7x7spcojafshdpq2esqylbe&count=3)
-
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31j4m7x7spcojafshdpq2esqylbe)
 </div>
 
 <br>
